@@ -452,3 +452,4 @@
 {"service": "VPN сервер", "url": "https://ru.willitrun.ru", "timestamp": "2026-12-20T17:39:56.180433", "status": "OK", "http_code": 200, "duration_ms": 1028.06, "error": null}
 {"service": "VPN сервер", "url": "https://ru.willitrun.ru", "timestamp": "2026-12-20T20:44:35.266082", "status": "OK", "http_code": 200, "duration_ms": 744.1, "error": null}
 {"service": "VPN сервер", "url": "https://ru.willitrun.ru", "timestamp": "2026-12-20T23:55:53.455291", "status": "OK", "http_code": 200, "duration_ms": 602.76, "error": null}
+{"service": "VPN сервер", "url": "https://ru.willitrun.ru", "timestamp": "2026-12-21T03:56:20.541521", "status": "OK", "http_code": 200, "duration_ms": 834.84, "error": null}
